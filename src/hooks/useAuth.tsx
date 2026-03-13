@@ -11,14 +11,11 @@ const AuthContext = createContext<AuthContextData>({} as AuthContextData);
 export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [isLogged, setIsLogged] = useState(false);
 
-  console.log(isLogged);
-
   function signIn() {
     setIsLogged(true);
   }
 
   function signOut() {
-    console.log("deslogado");
     setIsLogged(false);
   }
 

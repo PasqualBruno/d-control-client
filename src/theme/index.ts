@@ -116,7 +116,7 @@ export const colors = {
       action: "#0AB17C",
       actionPressed: "#0AB17C",
       disabled: "#989898",
-      onAction: "#00150B",
+      onAction: "#BDFFDF",
       success: "#bbf7d0",
       warning: "#fde68a",
       info: "#bfdbfe",
@@ -154,3 +154,12 @@ export const colors = {
     },
   },
 };
+
+export type ThemeColors = typeof colors.light;
+
+export type Typography = typeof typography;
+
+export interface AppTheme {
+  colors: ThemeColors;
+  typography: Typography;
+}
